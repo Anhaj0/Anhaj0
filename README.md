@@ -5,13 +5,22 @@
 
   <p><strong>Computer Vision Engineer · Colombo, Sri Lanka</strong></p>
 
-  <p><strong>Open to work</strong> · Full-time associate roles in computer vision, AI, machine learning and software engineering</p>
+  <p><strong>Open to work</strong> · Computer vision, machine learning and software engineering</p>
   <p>On-site in or near Colombo · Remote from Sri Lanka for teams worldwide</p>
 
   <p><a href="https://anhaj0.github.io/">Portfolio</a> · <a href="https://anhaj0.github.io/Anhaj-Uwaisulkarni-CV.pdf">View my CV</a> · <a href="mailto:anhaj02003@gmail.com">Email me</a> · <a href="https://www.linkedin.com/in/anhaj-uwaisulkarni">LinkedIn</a></p>
 </div>
 
 I build camera systems that measure garments, count products on moving conveyors and help operators find events in video. I work with Python, OpenCV and YOLO, from training models to running them on NVIDIA Jetson hardware.
+
+## Try the projects
+
+| Live demo | What to try | Code |
+| --- | --- | --- |
+| [Boxbench](https://anhaj0.github.io/boxbench/) | Lower the detector confidence from 0.50 to 0.45 to recover a missed parcel. At 0.40, a duplicate appears. | [JavaScript and tests](https://github.com/Anhaj0/boxbench) |
+| [Tracefold](https://anhaj0.github.io/tracefold/) | Select `/predict` to see how a slow endpoint can hide behind a healthy overall latency number. | [Python CLI and tests](https://github.com/Anhaj0/tracefold) |
+
+Both demos use synthetic data. The industrial projects below describe my work at EVOQ.
 
 ## Industrial computer vision
 
